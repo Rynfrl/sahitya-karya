@@ -11,17 +11,17 @@ export default function Hero() {
       />
       <div className="pointer-events-none absolute inset-0 z-0">
         <div
-          className="absolute inset-y-0 left-0 w-full md:w-[80%] backdrop-blur-md backdrop-saturate-110 bg-black/40"
+          className="absolute inset-y-0 left-0 w-full md:w-[80%] backdrop-blur-md backdrop-saturate-110 bg-white/20"
           style={{ clipPath: 'polygon(0% 0%, 100% 0%, 55% 0%, 35% 50%, 50% 90%, 55% 100%, 0% 100%)' }}
         ></div>
       </div>
 
       <div className="relative z-10 flex h-full max-w-3xl flex-col px-4 sm:px-10 md:px-20 text-white py-8 md:py-0">
         <div className="pt-8 md:pt-16 mb-8 md:mb-14">
-          <img 
-            src="/image/sahitya-logo.png" 
-            alt="PT. Sahitya Karya Engineering" 
-            className="h-12 sm:h-16 md:h-20 w-auto object-contain drop-shadow-md" 
+          <img
+            src="/image/sahitya-logo.png"
+            alt="PT. Sahitya Karya Engineering"
+            className="h-12 sm:h-16 md:h-20 w-auto object-contain drop-shadow-md"
           />
         </div>
 
@@ -35,14 +35,14 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
             <a
               className="group w-fit rounded-full bg-white px-8 sm:px-10 py-3 sm:py-3.5 font-semibold text-[#0B2F6B] shadow-lg transition hover:-translate-y-0.5 hover:bg-blue-50 text-sm sm:text-base flex items-center gap-2"
-              href="#contact"
+              href="/contact"
             >
               Contact Us
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
             <a
               className="group w-fit rounded-full border border-white/70 bg-white/10 px-8 sm:px-10 py-3 sm:py-3.5 font-semibold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-white/20 hover:border-white text-sm sm:text-base flex items-center gap-2"
-              href="#services"
+              href="/services"
             >
               Explore Our Services
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

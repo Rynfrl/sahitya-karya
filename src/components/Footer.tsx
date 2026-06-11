@@ -54,7 +54,7 @@ export default function Footer() {
             <li><a href="/products" className="hover:text-[#3B6C8D] transition-colors">Our Products</a></li>
             <li><a href="/experiences" className="hover:text-[#3B6C8D] transition-colors">Our Experiences</a></li>
             <li><a href="/legal-documents" className="hover:text-[#3B6C8D] transition-colors">Legal Documents</a></li>
-            <li><a href="#" className="hover:text-[#3B6C8D] transition-colors">Skill Certifications</a></li>
+            <li><a href="/skill-certifications" className="hover:text-[#3B6C8D] transition-colors">Skill Certifications</a></li>
           </ul>
         </div>
 

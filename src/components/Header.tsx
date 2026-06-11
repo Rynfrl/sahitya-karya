@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { MessageCircle, X, MapPin, Phone, Mail, Camera } from 'lucide-react';
 
+
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -17,6 +18,14 @@ export default function Header() {
       document.body.style.overflow = 'unset';
     };
   }, [isOpen]);
+
+  const InstagramIcon = ({ className }: { className?: string }) => (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  );
 
   const toggleMenu = () => setIsOpen(!isOpen);
 
@@ -121,7 +130,7 @@ export default function Header() {
                 <a href="/legal-documents" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Legal Documents</a>
               </li>
               <li>
-                <a href="#" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Skill Certifications</a>
+                <a href="/skill-certifications" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Skill Certifications</a>
               </li>
             </ul>
           </nav>
@@ -142,13 +151,14 @@ export default function Header() {
                 <Mail className="w-5 h-5 text-[#3B6C8D] shrink-0" />
                 <p className="text-sm text-gray-600 break-all">ptsahityakaryaengineering@gmail.com</p>
               </div>
+              <div className="flex flex-col items-center md:items-start gap-3">
+                <a href="https://www.instagram.com/sahityakarya/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-[#3B6C8D] transition-colors">
+                  <InstagramIcon className="w-5 h-5 text-[#E1306C]" />
+                  <span>@sahityakarya</span>
+                </a>
+              </div>
             </div>
 
-            <div className="flex items-center gap-3">
-              <a href="#" className="w-10 h-10 rounded-full bg-[#EBE9FF] flex items-center justify-center text-[#0B2F6B] hover:bg-[#0B2F6B] hover:text-white transition-colors shadow-sm">
-                <Camera className="w-4 h-4" />
-              </a>
-            </div>
           </div>
 
         </div>
