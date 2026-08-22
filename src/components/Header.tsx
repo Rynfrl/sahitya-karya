@@ -34,7 +34,7 @@ export default function Header() {
       {/* Mobile Top Header */}
       <header className="lg:hidden fixed top-0 left-0 right-0 z-[50] bg-white shadow-md">
         <div className="flex items-center justify-between px-5 py-4">
-          <img src="/image/sahitya-logo.png" alt="PT. Sahitya Karya Engineering" className="h-8 w-auto" />
+          <img src="/image/sahitya-logo.webp" alt="PT. Sahitya Karya Engineering" className="h-8 w-auto scale-125 origin-left transition-transform" />
           <button
             className="flex flex-col justify-center items-center gap-1.5 w-10 h-10 relative"
             onClick={toggleMenu}
@@ -50,9 +50,9 @@ export default function Header() {
 
       {/* Desktop Persistent Sidebar (Closed State indicator) */}
       <div className="hidden lg:block fixed top-0 right-0 z-[50] h-screen pointer-events-none">
-        <div className="h-full flex flex-col pointer-events-auto shadow-lg rounded-l-[32px] overflow-hidden w-20 py-8 justify-between items-center z-10 relative">
+        <div className="h-full flex flex-col pointer-events-auto shadow-lg rounded-l-[32px] overflow-hidden w-20 py-8 justify-between items-center z-10 relative bg-white">
           <button
-            className="flex flex-col justify-center items-center gap-1.5 w-12 h-12 hover:opacity-70 transition-opacity bg-white rounded-full shadow-sm"
+            className="flex flex-col justify-center items-center gap-1.5 w-12 h-12 hover:opacity-70 transition-opacity bg-slate-50 rounded-full shadow-sm"
             onClick={toggleMenu}
             aria-label="Open Menu"
           >
@@ -70,10 +70,10 @@ export default function Header() {
               href="https://wa.me/6281578904211"
               target="_blank"
               rel="noopener noreferrer"
-              className="relative cursor-pointer flex items-center justify-center bg-white w-12 h-12 rounded-full shadow-md hover:bg-gray-50 transition-colors"
+              className="relative cursor-pointer flex items-center justify-center bg-slate-50 w-12 h-12 rounded-full shadow-md hover:bg-gray-100 transition-colors"
               title="Hubungi via WhatsApp"
             >
-              <img src="/image/fg-wilson-logo.png" alt="FG Wilson Logo" className="w-8 h-8 object-contain" />
+              <img src="/image/fg-wilson-logo.webp" alt="FG Wilson Logo" className="w-8 h-8 object-contain" />
               <span className="absolute -right-1 -bottom-1 w-6 h-6 bg-[#25D366] rounded-full flex items-center justify-center border-2 border-white shadow-lg">
                 <MessageCircle className="w-3 h-3 text-white fill-current" />
               </span>
@@ -102,7 +102,7 @@ export default function Header() {
         <div className="p-8 sm:p-12 pt-20 sm:pt-20 h-full flex flex-col">
 
           <div className="mb-10">
-            <img src="/image/sahitya-logo.png" alt="PT. Sahitya Karya Engineering" className="h-14 w-auto mb-6" />
+            <img src="/image/sahitya-logo.webp" alt="PT. Sahitya Karya Engineering" className="h-14 w-auto mb-6 scale-125 origin-left transition-transform" />
             <p className="text-gray-600 text-sm leading-relaxed">
               PT. Sahitya Karya Engineering is a credibly reputable contractor company specializing in EPC, Mechanical, and Electrical Maintenance & Engineering services.
             </p>
@@ -115,22 +115,19 @@ export default function Header() {
                 <a href="/" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Home</a>
               </li>
               <li>
-                <a href="/contact" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Contact Us</a>
+                <a href="/legal-documents" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Legal Documents</a>
+              </li>
+              <li>
+                <a href="/products" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Our Product</a>
               </li>
               <li>
                 <a href="/services" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Our Services</a>
               </li>
               <li>
-                <a href="/products" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Our Products</a>
-              </li>
-              <li>
                 <a href="/experiences" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Our Experiences</a>
               </li>
               <li>
-                <a href="/legal-documents" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Legal Documents</a>
-              </li>
-              <li>
-                <a href="/skill-certifications" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Skill Certifications</a>
+                <a href="/contact" className="text-xl sm:text-2xl font-bold text-[#0B2F6B] hover:text-[#3B6C8D] transition-colors" onClick={() => setIsOpen(false)}>Contact Us</a>
               </li>
             </ul>
           </nav>
@@ -145,7 +142,7 @@ export default function Header() {
               </div>
               <div className="flex items-center gap-4">
                 <Phone className="w-5 h-5 text-[#3B6C8D] shrink-0" />
-                <p className="text-sm text-gray-600">0815 7890 4211</p>
+                <p className="text-sm text-gray-600">0815 7890 4211 / 0811 2009 4466</p>
               </div>
               <div className="flex items-center gap-4">
                 <Mail className="w-5 h-5 text-[#3B6C8D] shrink-0" />

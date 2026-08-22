@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     siteName: 'PT. Sahitya Karya Engineering',
     images: [
       {
-        url: '/images/og-sahitya-karya.jpg', // Siapkan gambar resolusi 1200x630 di folder public/images
+        url: '/images/og-sahitya-karya.webp', // Siapkan gambar resolusi 1200x630 di folder public/images
         width: 1200,
         height: 630,
         alt: 'PT. Sahitya Karya Engineering Hero Image',
@@ -59,12 +59,12 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'PT. Sahitya Karya Engineering | EPC Solutions',
     description: 'Integrated EPC, Mechanical, and Electrical Maintenance & Engineering Solution.',
-    images: ['/images/og-sahitya-karya.jpg'],
+    images: ['/images/og-sahitya-karya.webp'],
   },
   icons: {
-    icon: 'icon.png', // Pastikan file favicon ada di folder public
-    shortcut: 'icon.png',
-    apple: 'icon.png',
+    icon: 'icon.webp', // Pastikan file favicon ada di folder public
+    shortcut: 'icon.webp',
+    apple: 'icon.webp',
   },
   robots: {
     index: true,

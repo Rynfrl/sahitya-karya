@@ -7,7 +7,7 @@ import Link from 'next/link';
 
 const experienceData = [
   {
-    year: 'OIL & GAS', // Mengubah state year menjadi nama sektor industri
+    year: 'OIL & GAS',
     projects: [
       {
         title: "Nationwide Electrostatic Lightning Protection System Installation & Maintenance (2-Year Contract)",
@@ -110,7 +110,7 @@ export default function ExperiencesPage() {
           {/* Hero Section */}
           <section
             className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-cover bg-center"
-            style={{ backgroundImage: 'url("/image/technicians-hardhats-outdoor-briefing.png")' }}
+            style={{ backgroundImage: 'url("/image/technicians-hardhats-outdoor-briefing.webp")' }}
           >
             <div className="absolute inset-0 bg-[#0B0F19]/85 mix-blend-multiply"></div>
             <div className="absolute inset-0 bg-gradient-to-br from-[#0B2F6B]/60 to-transparent"></div>
@@ -119,12 +119,19 @@ export default function ExperiencesPage() {
               <div className="flex items-center gap-2 text-slate-400 text-sm font-semibold tracking-wide uppercase mb-6">
                 <Link href="/" className="hover:text-white transition-colors">Home</Link>
                 <span>›</span>
-                <span className="text-white">Experiences</span>
+                <span className="text-white">Our Experiences</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight uppercase">
                 OUR EXPERIENCES
               </h1>
+
+              {/* Explanatory Paragraph with Bold Brand Name */}
+              <p className="text-slate-300 text-base sm:text-lg lg:text-xl max-w-3xl mt-6 leading-relaxed">
+                Explore the extensive project execution portfolio of{' '}
+                <strong className="font-bold text-[#3B6C8D]">PT. Sahitya Karya Engineering</strong>{' '}
+                across major industrial sectors including Oil &amp; Gas, Power &amp; Utilities, Manufacturing, and Healthcare.
+              </p>
             </div>
           </section>
 
@@ -132,7 +139,7 @@ export default function ExperiencesPage() {
           <section className="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
             <div className="grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-12">
 
-              {/* Left Sidebar: Year Navigation */}
+              {/* Left Sidebar: Sector Navigation */}
               <div className="col-span-1 flex flex-col space-y-2 md:border-r border-slate-200 pr-0 md:pr-8">
 
                 <div className="flex flex-row md:flex-col overflow-x-auto md:overflow-visible gap-3 pb-4 md:pb-0 scrollbar-hide">
@@ -140,7 +147,7 @@ export default function ExperiencesPage() {
                     <button
                       key={data.year}
                       onClick={() => setActiveYear(data.year)}
-                      className={`text-left px-5 py-3.5 rounded-xl text-lg transition-all duration-300 min-w-[100px] md:min-w-0 ${activeYear === data.year
+                      className={`text-left px-5 py-3.5 rounded-xl text-base lg:text-lg transition-all duration-300 min-w-[140px] md:min-w-0 ${activeYear === data.year
                         ? 'bg-[#0B2F6B] text-white shadow-md font-bold'
                         : 'text-slate-600 bg-white hover:text-[#0B2F6B] hover:bg-slate-100 border border-slate-200 hover:border-slate-300 font-medium'
                         }`}
@@ -161,11 +168,11 @@ export default function ExperiencesPage() {
                   {activeData.projects.map((project, idx) => (
                     <div
                       key={idx}
-                      className="bg-white border border-slate-100 p-6 md:p-8 rounded-2xl hover:border-slate-300 hover:shadow-lg transition-all duration-300 flex flex-col justify-center group"
+                      className="bg-white border border-slate-200 p-6 md:p-8 rounded-2xl hover:border-[#3B6C8D] hover:shadow-lg transition-all duration-300 flex flex-col justify-center group"
                     >
                       <h3 className="text-base md:text-lg font-bold text-[#0B2F6B] group-hover:text-[#3B6C8D] transition-colors">{project.title}</h3>
                       <p className="text-sm md:text-base text-slate-600 mt-2 flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-[#3B82F6] shrink-0"></span>
+                        <span className="w-2 h-2 rounded-full bg-[#3B6C8D] shrink-0"></span>
                         {project.client}
                       </p>
                     </div>

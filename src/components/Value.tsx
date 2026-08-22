@@ -15,7 +15,7 @@ export default function Value() {
           <img
             alt="Our Vision"
             className="mb-6 sm:mb-8 h-48 sm:h-56 md:h-64 w-full rounded-2xl object-cover shadow-sm"
-            src="/image/high-voltage-transformer-restricted-area.png"
+            src="/image/high-voltage-transformer-restricted-area.webp"
           />
           <h3 className="mb-3 sm:mb-4 text-2xl md:text-3xl font-semibold text-[#0B2F6B]">
             Our Vision
@@ -30,7 +30,7 @@ export default function Value() {
           <img
             alt="Our Mission"
             className="mb-6 sm:mb-8 h-48 sm:h-56 md:h-64 w-full rounded-2xl object-cover shadow-sm"
-            src="/image/indoor-tan-electrical-panels.png"
+            src="/image/indoor-tan-electrical-panels.webp"
           />
           <h3 className="mb-3 sm:mb-4 text-2xl md:text-3xl font-semibold text-[#0B2F6B]">
             Our Mission

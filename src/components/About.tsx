@@ -10,17 +10,17 @@ export default function About() {
         <div className="grid grid-cols-2 gap-3 sm:gap-4 md:gap-5 md:max-w-full md:mx-0">
           <img
             className="h-32 sm:h-40 md:h-48 lg:h-56 w-full rounded-lg sm:rounded-xl object-cover shadow-md"
-            src="/image/technician-working-on-schneider-panel.png"
+            src="/image/technician-working-on-schneider-panel.webp"
             alt="Technician working on panel"
           />
           <img
             className="h-32 sm:h-40 md:h-48 lg:h-56 w-full rounded-lg sm:rounded-xl object-cover shadow-md"
-            src="/image/row-of-electrical-control-panels.png"
+            src="/image/row-of-electrical-control-panels.webp"
             alt="Control Panels"
           />
           <img
             className="col-span-2 h-40 sm:h-48 md:h-56 lg:h-72 w-full rounded-lg sm:rounded-xl object-cover shadow-md object-top"
-            src="/image/technicians-safety-briefing-gas-station.png"
+            src="/image/technicians-safety-briefing-gas-station.webp"
             alt="Safety Briefing"
           />
         </div>

@@ -3,12 +3,12 @@ import { ShieldCheck, Award } from 'lucide-react';
 
 export default function Experiences() {
   const brands = [
-    { name: "ABB", src: "/image/schneider-electric-logo.png" },
-    { name: "Schneider Electric", src: "/image/siemens-logo.png" },
-    { name: "Mitsubishi Electric", src: "/image/mitsubishi-electric-alt-logo.png" },
-    { name: "Cummins", src: "/image/emerson-logo.png" },
-    { name: "Philips", src: "/image/philips-logo.png" },
-    { name: "Kabel Metal Indonesia", src: "/image/endress-hauser-logo.png" },
+    { name: "ABB", src: "/image/schneider-electric-logo.webp" },
+    { name: "Schneider Electric", src: "/image/siemens-logo.webp" },
+    { name: "Mitsubishi Electric", src: "/image/mitsubishi-electric-alt-logo.webp" },
+    { name: "Cummins", src: "/image/emerson-logo.webp" },
+    { name: "Philips", src: "/image/philips-logo.webp" },
+    { name: "Kabel Metal Indonesia", src: "/image/endress-hauser-logo.webp" },
   ];
 
   return (

@@ -6,16 +6,16 @@ import Footer from '@/components/Footer';
 import Link from 'next/link';
 
 const certifications = [
-  { title: "DETROIT DIESEL", image: "/image/skill-certifications/detroit-diesel-generator.jpg" },
-  { title: "FOTON", image: "/image/skill-certifications/foton-generator.jpg" },
-  { title: "ISUZU", image: "/image/skill-certifications/isuzu-generator.jpg" },
-  { title: "JOHN DEERE", image: "/image/skill-certifications/john-deere-generator.jpg" },
-  { title: "LISTER PETTER", image: "/image/skill-certifications/lister-petter-generator.jpg" },
-  { title: "MTU", image: "/image/skill-certifications/mtu-generator.jpg" },
-  { title: "RICARDO", image: "/image/skill-certifications/ricardo-generator.jpg" },
-  { title: "SCANIA", image: "/image/skill-certifications/scania-generator.jpg" },
-  { title: "VOLVO PENTA", image: "/image/skill-certifications/volvo-penta-generator.jpg" },
-  { title: "YANMAR", image: "/image/skill-certifications/yanmar-generator.jpg" },
+  { title: "DETROIT DIESEL", image: "/image/skill-certifications/detroit-diesel-generator.webp" },
+  { title: "FOTON", image: "/image/skill-certifications/foton-generator.webp" },
+  { title: "ISUZU", image: "/image/skill-certifications/isuzu-generator.webp" },
+  { title: "JOHN DEERE", image: "/image/skill-certifications/john-deere-generator.webp" },
+  { title: "LISTER PETTER", image: "/image/skill-certifications/lister-petter-generator.webp" },
+  { title: "MTU", image: "/image/skill-certifications/mtu-generator.webp" },
+  { title: "RICARDO", image: "/image/skill-certifications/ricardo-generator.webp" },
+  { title: "SCANIA", image: "/image/skill-certifications/scania-generator.webp" },
+  { title: "VOLVO PENTA", image: "/image/skill-certifications/volvo-penta-generator.webp" },
+  { title: "YANMAR", image: "/image/skill-certifications/yanmar-generator.webp" },
 ];
 
 export default function SkillCertificationsPage() {

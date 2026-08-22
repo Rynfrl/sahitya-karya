@@ -101,7 +101,7 @@ export default function Services() {
             {/* Inner White Hole */}
             <div className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none">
               <div className="w-40 h-40 sm:w-44 sm:h-44 lg:w-52 lg:h-52 bg-white rounded-full flex items-center justify-center shadow-inner relative overflow-hidden pointer-events-auto">
-                 <img src="/image/sahitya-logo.png" alt="Logo" className="w-24 sm:w-28 object-contain" />
+                 <img src="/image/sahitya-logo.webp" alt="Logo" className="w-24 sm:w-28 object-contain" />
               </div>
             </div>
             

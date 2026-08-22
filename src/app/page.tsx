@@ -2,7 +2,7 @@ import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Value from '@/components/Value';
-import Services from '@/components/Services';
+import OrgStructure from '@/components/OrgStructure';
 import Industry from '@/components/Industry';
 import Partners from '@/components/Partners';
 import Experiences from '@/components/Experiences';
@@ -16,7 +16,7 @@ export default function Home() {
         <Hero />
         <About />
         <Value />
-        <Services />
+        <OrgStructure />
         <Industry />
         <Partners />
         <Experiences />
@@ -25,3 +25,4 @@ export default function Home() {
     </div>
   );
 }
+

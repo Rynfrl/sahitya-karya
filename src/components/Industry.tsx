@@ -5,13 +5,13 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 export default function Industry() {
   const industries = [
-    { name: "Hospitality / Healthcare", img: "/image/hospital-corridor-ruang-subing-paru.png" },
-    { name: "Agro-industry", img: "/image/technicians-hardhats-outdoor-briefing.png" },
-    { name: "Chemical & Petrochemical", img: "/image/pertamina-workers-inspecting-oil-filtration.png" },
-    { name: "F&B (Food & Beverage)", img: "/image/technicians-cleaning-electrical-panel.png" },
-    { name: "Manufacturing", img: "/image/technicians-inspecting-industrial-machine.png" },
-    { name: "Mining", img: "/image/zoomlion-telehandler-moving-generator-night.png" },
-    { name: "Oil & Gas", img: "/image/pertamina-technicians-looking-inside-panel.png" }
+    { name: "Hospitality / Healthcare", img: "/image/hospital-corridor-ruang-subing-paru.webp" },
+    { name: "Agro-industry", img: "/image/technicians-hardhats-outdoor-briefing.webp" },
+    { name: "Chemical & Petrochemical", img: "/image/pertamina-workers-inspecting-oil-filtration.webp" },
+    { name: "F&B (Food & Beverage)", img: "/image/technicians-cleaning-electrical-panel.webp" },
+    { name: "Manufacturing", img: "/image/technicians-inspecting-industrial-machine.webp" },
+    { name: "Mining", img: "/image/zoomlion-telehandler-moving-generator-night.webp" },
+    { name: "Oil & Gas", img: "/image/pertamina-technicians-looking-inside-panel.webp" }
   ];
 
   const [activeIndex, setActiveIndex] = useState(3);
